@@ -1,0 +1,26 @@
+{
+    "process_name": "Lap rap da buoc tren 1 vat the",
+    "steps": [
+        {
+            "step_id": 1,
+            "description": "Lay DT tu Khay linh kien",
+            "target_object": "tool_screwdriver",
+            "required_action": "HOLDING",
+            "required_zone": "ZONE_SOURCE"
+        },
+        {
+            "step_id": 2,
+            "description": "Dua DT vao Vung thao tac (Giua ban)",
+            "target_object": "tool_screwdriver",
+            "required_action": "HOLDING",
+            "required_zone": "ZONE_WORK"
+        },
+        {
+            "step_id": 3,
+            "description": "Cat DT vao hop thanh pham",
+            "target_object": "tool_screwdriver",
+            "required_action": "HOLDING",
+            "required_zone": "ZONE_FINISH"
+        }
+    ]
+}

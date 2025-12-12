@@ -1,0 +1,57 @@
+{
+    "process_name": "Quy trinh lap rap",
+    "steps": [
+        {
+            "step_id": 1,
+            "description": "Step1",
+            "required_action": "HOLDING",
+            "target_object": "step1",
+            "instructions": [
+                "BUOC 1: LAP PHAN TREN",
+                "- Cam than bang tay khong thuan.",
+                "- Dung tay thuan gan nguc vao than (nghe tieng 'khop').",
+                "- Gan dau len nguc.",
+                "- Kiem tra: Xoay nhe dau va nguc de dam bao chac chan."
+            ]
+        },
+        {
+            "step_id": 2,
+            "description": "Step2",
+            "required_action": "HOLDING",
+            "target_object": "step2",
+            "instructions": [
+                "BUOC 2: LAP HAI TAY",
+                "- Xac dinh dung tay phai/trai (theo huong robot).",
+                "- Gan tay phai vao ranh tren than.",
+                "- An nhe den khi tay xoay tu nhien.",
+                "- Lap lai tuong tu cho tay trai."
+            ]
+        },
+        {
+            "step_id": 3,
+            "description": "Step3",
+            "required_action": "HOLDING",
+            "target_object": "step3",
+            "instructions": [
+                "BUOC 3: LAP HAI CHAN",
+                "- Cam than bang tay khong thuan giu trong tam.",
+                "- Gan chan phai vao khop duoi than.",
+                "- Kiem tra do chac, sau do gan chan trai.",
+                "- Dat robot xuong ban kiem tra can bang."
+            ]
+        },
+        {
+            "step_id": 4,
+            "description": "Step4",
+            "required_action": "HOLDING",
+            "target_object": "step4",
+            "instructions": [
+                "BUOC 4: DE VA HOAN THIEN",
+                "- Gan de vao chan robot, an nhe xuong.",
+                "- Kiem tra toan bo khop (dau, nguc, tay, chan).",
+                "- Xoay thu cac khop xem co bi cung/lech khong.",
+                "- Quan sat tong the: Dung ngay ngan, khong nghieng."
+            ]
+        }
+    ]
+}

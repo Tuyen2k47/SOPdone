@@ -1,0 +1,17 @@
+{
+    "process_name": "Quy trinh lap rap Demo",
+    "steps": [
+        {
+            "step_id": 1,
+            "description": "Cam dien thoai",
+            "required_action": "HOLDING",
+            "target_object": "tool_screwdriver"
+        },
+        {
+            "step_id": 2,
+            "description": "Cam linh kien A Chuot",
+            "required_action": "HOLDING",
+            "target_object": "component_A"
+        }
+    ]
+}
